@@ -7,6 +7,7 @@
 #include "NetRoleVisualizerComponent.generated.h"
 
 class UTextRenderComponent;
+class UMaterialInstanceDynamic;
 
 UCLASS(ClassGroup=(Custom), meta=(BlueprintSpawnableComponent))
 class MULTIPLAYER_TUTORIAL_API UNetRoleVisualizerComponent : public UActorComponent
