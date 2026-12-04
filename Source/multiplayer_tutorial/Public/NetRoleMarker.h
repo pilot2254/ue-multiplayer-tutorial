@@ -9,6 +9,7 @@
 class UStaticMeshComponent;
 class UTextRenderComponent;
 class UMaterialInstanceDynamic;
+class UNetRoleVisualizerComponent;
 
 UCLASS()
 class MULTIPLAYER_TUTORIAL_API ANetRoleMarker : public AActor
@@ -24,9 +25,6 @@ protected:
 public:
 	virtual void Tick(float DeltaTime) override;
 	
-public:
-	void VisualizeHasAuthority();
-	
 private:
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, meta=(AllowPrivateAccess=true))
 	TObjectPtr<UStaticMeshComponent> Mesh;
@@ -34,10 +32,6 @@ private:
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, meta=(AllowPrivateAccess=true))
 	TObjectPtr<UTextRenderComponent> TextRender;
 	
-	UPROPERTY()
-	TObjectPtr<UMaterialInstanceDynamic> MeshMaterial;
-	
-private:
-	void EnsureMaterial();
-	void Visualize(FText Text, FColor Color);
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, meta=(AllowPrivateAccess=true))
+	TObjectPtr<UNetRoleVisualizerComponent> NetRoleVisualizer;
 };
