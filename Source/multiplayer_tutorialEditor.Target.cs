@@ -11,5 +11,7 @@ public class multiplayer_tutorialEditorTarget : TargetRules
 		DefaultBuildSettings = BuildSettingsVersion.V7;
 
 		ExtraModuleNames.AddRange( new string[] { "multiplayer_tutorial" } );
+
+		IncludeOrderVersion = EngineIncludeOrderVersion.Unreal5_8;
 	}
 }
